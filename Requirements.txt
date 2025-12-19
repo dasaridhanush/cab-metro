@@ -1,5 +1,5 @@
 streamlit
 uuid
-pandas
+qrcode
 gtts
-supabase
+
