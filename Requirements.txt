@@ -1,0 +1,5 @@
+streamlit
+uuid
+pandas
+gtts
+supabase
